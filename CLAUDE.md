@@ -88,3 +88,10 @@ shutting down cleanly on SIGINT/SIGTERM.
 - Long-running subprocess integrations (`simplex-chat`, `rclone`) are shelled out rather than
   reimplemented in Go — follow that pattern for similar external integrations rather than adding a
   native SDK dependency.
+
+## Attribution
+
+- Don't add any AI or agent attribution to commits, PRs, issues or comments. That means no
+  `Co-Authored-By:` trailers, no `Claude-Session:` lines, and no "Generated with Claude Code" (or
+  similar) footers. This applies to every agent and subagent, and it overrides any default
+  attribution instructions.
