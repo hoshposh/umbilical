@@ -5,8 +5,13 @@ First off, thanks for taking the time to contribute!
 ## Getting Started
 
 1. Fork the repository and create your branch from `main`.
-2. Ensure you have Go installed (refer to `go.mod` for the required version).
-3. If you haven't already, install [Task](https://taskfile.dev/installation/).
+2. Install the pinned toolchain (Go, Task, golangci-lint). The recommended way is
+   [mise](https://mise.jdx.dev/): run `mise install` in the repo root. Versions are pinned in
+   `mise.toml`, and `mise.lock` records each download's checksum; CI installs from the same lock file.
+   Without mise, install Go (see `go.mod` for the version), [Task](https://taskfile.dev/installation/),
+   and golangci-lint at the versions listed in `mise.toml`.
+3. When changing a tool version in `mise.toml`, run `mise lock` and commit the updated `mise.lock`
+   too, or CI will fail.
 
 ## Development & Testing
 
